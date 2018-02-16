@@ -1,0 +1,2 @@
+This operation can be used to exclude unwanted epochs. The epochs are first individually marked for exclusion by checking the **Exclude Epoch** checkbox at the bottom. Once the undesired epochs have been marked, this operation should be applied.
+<img alt="visualEEG_exclude_001 PNG image" src="https://github.com/GallVp/visualEEG/blob/master/docs/img/visualEEG_exclude_001.png"/>

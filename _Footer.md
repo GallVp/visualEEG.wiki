@@ -1,0 +1,1 @@
+This documentation and included images have been made available online through a [Creative Commons Attribution-ShareAlike 3.0 license](https://creativecommons.org/licenses/by-sa/3.0/us/).
