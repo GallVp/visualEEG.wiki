@@ -4,4 +4,4 @@ This operation determines the characteristics of [bereitschaft potential (BP)](h
 3. MP: The minimum voltage value in 0.5 seconds window around the movement onset.
 
 All the features are determined for each channel and each epoch separately.
-<img alt="visualEEG_bp_001 PNG image" src="https://github.com/GallVp/visualEEG/blob/master/docs/img/visualEEG_bp_001.png"/>
+<img alt="visualEEG_bp_001 PNG image" src="https://github.com/GallVp/visualEEG/wiki/img/visualEEG_bp_001.png"/>

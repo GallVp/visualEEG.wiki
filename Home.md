@@ -16,5 +16,5 @@ visualEEG is a MATLAB/GUIDE based toolbox which can be used for very basic analy
 8. [Exclude Epochs](https://github.com/GallVp/visualEEG/wiki/Exclude-Epochs)
 9. Channel Mean, Epoch Mean
 10. [Band Power](https://mathworks.com/help/signal/ref/bandpower.html)
-11. [EEG Bands](https://github.com/GallVp/visualEEG/wiki/EEG-Bands)
-12. [BP Feat. (Bereitschaft Potential features)](https://github.com/GallVp/visualEEG/wiki/BP-Feat.)
+11. [eegBands](https://github.com/GallVp/visualEEG/wiki/EEG-Bands)
+12. [bpFeat (Bereitschaft Potential features)](https://github.com/GallVp/visualEEG/wiki/BP-Feat)
