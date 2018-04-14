@@ -4,6 +4,7 @@ visualEEG is a MATLAB/GUIDE based toolbox which can be used for very basic analy
 1. [Installation](https://github.com/GallVp/visualEEG/wiki/Installation)
 2. [Importing data](https://github.com/GallVp/visualEEG/wiki/Importing-Data)
 3. [Sample data explained](https://github.com/GallVp/visualEEG/wiki/Sample-Data)
+4. [Adding new operations](https://github.com/GallVp/visualEEG/wiki/Adding-New-Operations)
 
 # Available Operations
 1. [Detrend, Normalize, Abs, and Remove Common Mode](https://github.com/GallVp/visualEEG/wiki/Detrend,-Normalize,-...)
