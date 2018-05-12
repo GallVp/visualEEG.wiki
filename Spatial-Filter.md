@@ -1,3 +1,0 @@
-This operation applies a spatial filter across channels. Y<sub>M × 1</sub>  = X<sub>M × N</sub> × w<sub>N × 1</sub>, where X is a matrix with N channels across columns and Y has only 1 channel which is a linear combination of the channels of X. w is the weighting vector. The spatial filter combines all the channels into one channel using these weights.
-
-If the dataset has more than one epoch, this operation is applied to each epoch separately.

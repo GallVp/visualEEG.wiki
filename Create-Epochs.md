@@ -1,3 +1,0 @@
-This operation creates time epochs of continuous data. The first time this operation is used, visualEEG asks for the name of events variable. This variable contains a vector of indices corresponding to events around which epochs have to be constructed. 
-
-This operation also asks for a time window [timeBefore timeAfter] in seconds. Each epoch has data starting at *timeBefore* seconds before the event up to *timeAfter* seconds after the event.

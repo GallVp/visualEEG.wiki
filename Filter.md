@@ -1,3 +1,0 @@
-This operation applies 2nd order zero-phase butterworth filter to each channel of data using MATLAB's [filtfilt](https://mathworks.com/help/signal/ref/filtfilt.html) command. If there are more than one epoch, it is applied to each epoch individually.
-
-Two options are available: (I) frequency band, (II) *isBandStop* which can be 0 or 1, 0 means the filter is band-pass and 1 means the filter is band-stop.
